@@ -6,12 +6,11 @@
 malqod@github
 -------------
 About:     learning by building
-Focus:     CLI and finance tools
+Focus:     Solana smart contract engineer,Python Backend(Fast-API),
 Languages:  Python, Rust
-Also:      PowerShell, TypeScript, Docker
+Also:      PowerShell, TypeScript, Docker, Solidity(Anchor)
 Projects:  Wallet, Todo-cli, Trading journal
-Repos:     24 public
-Activity:  90 contributions / year
+
 ``` 
 
 <br clear="right" />
