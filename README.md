@@ -6,9 +6,9 @@
 malqod@github
 -------------
 About:     learning by building
-Focus:     Solana, backend, CLI tools
+Focus:     Solana, backend,Python(backend-Fast-API)
 Languages: Python, Rust, TypeScript
-Also:      PowerShell, Docker, Solidity
+Also:      PowerShell, Docker, Solidity(ANCHOR)
 Building:  smart contracts with Anchor
 Projects:  Wallet, Todo-cli, Trading journal
 ```
