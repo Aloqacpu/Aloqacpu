@@ -1,8 +1,6 @@
 > `neofetch`
 
-<a href="https://tenor.com/view/computer-typing-anime-aesthetic-gif-20174570">
-  <img align="right" width="190" src="https://media1.tenor.com/m/FP3KLUuiKOkAAAAd/computer-typing.gif" alt="Anime character typing on a laptop" />
-</a>
+<img align="right" width="190" src="https://github.com/Aloqacpu.png" alt="Aloqacpu avatar" />
 
 ```text
 malqod@github
@@ -33,13 +31,13 @@ Projects:  Wallet, Todo-cli, Trading journal
 
 ### Stats
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aloqacpu&theme=github_dark" alt="Aloqacpu GitHub stats" /></td>
-    <td width="50%"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aloqacpu&theme=github_dark" alt="Top languages by commit" /></td>
+    <td width="50%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aloqacpu&theme=github_dark" alt="Aloqacpu GitHub stats" /></td>
+    <td width="50%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aloqacpu&theme=github_dark" alt="Top languages by commit" /></td>
   </tr>
   <tr>
-    <td colspan="2"><img width="100%" src="https://streak-stats.demolab.com/?user=Aloqacpu&theme=github-dark&hide_border=true" alt="Aloqacpu contribution streak" /></td>
+    <td colspan="2" align="center"><img src="https://streak-stats.demolab.com/?user=Aloqacpu&theme=github-dark&hide_border=true&card_width=1000" alt="Aloqacpu contribution streak" /></td>
   </tr>
 </table>
 
